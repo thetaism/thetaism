@@ -1,8 +1,5 @@
 # hello, i am @thetaism !
 
-### about me 👰
-- a lot of my work is kept private or locally, so don't expect much on here ! 
-
 ### skills 👩‍💻
 - **programming languages:** ```c#```, ```lua```, ```javascript```, ```php```, ```gdscript```, ```python```, ```html```, ```css```
 - **technologies & tools:** ```love2d```, ```godot```, ```roblox```
