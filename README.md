@@ -1,6 +1,5 @@
-### skills 👩‍💻
-- **programming languages:** ```c#```, ```lua```, ```javascript```, ```php```, ```gdscript```, ```python```, ```html```, ```css```
-- **technologies & tools:** ```love2d```, ```godot```, ```roblox```
+**programming languages:** ```c#```, ```lua```, ```javascript```, ```php```, ```gdscript```, ```python```, ```html```, ```css```
+**technologies & tools:** ```love2d```, ```godot```, ```roblox```
 
 <!--
 **thetaism/thetaism** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
