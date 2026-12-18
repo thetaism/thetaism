@@ -1,4 +1,5 @@
-- **programming languages:** `c#`, `lua`, `javascript`, `php`, `gdscript`, `python`, `html`, `css`
-- **technologies & tools:** `love2d`, `godot`, `roblox`
-- 
-- **note:** ai-assisted repos are just rough personal experiments, not meant for redistribution.
+- **languages:** `c#` `lua` `javascript` `php` `gdscript` `python` `html` `css`
+- **tools:** `love2d` `godot` `roblox`
+
+---
+<sub>ai-assisted repos are strictly personal experiments — not meant for redistribution.</sub>
